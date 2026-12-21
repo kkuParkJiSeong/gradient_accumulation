@@ -32,9 +32,11 @@ gradient_accumulation/
 │   ├── A_first_32_train.pt       # 첫 32장 처리 직후 가중치
 │   ├── B_first_32_train.pt
 │   ├── C_first_32_train.pt
+│   ├── D_first_32_train.pt
 │   ├── model_A.pt                # 5에포크 학습 완료 모델
 │   ├── model_B.pt
 │   └── model_C.pt
+│   └── model_D.pt
 └── src/gradient_accumulation/
     ├── data.py                   # load_digits() 전처리·분할
     ├── model.py                  # 모델 구조(64->32->10), LR/MOMENTUM, 모델 저장, 불러오기
@@ -43,6 +45,7 @@ gradient_accumulation/
     ├── train_A.py                # 모델 A
     ├── train_B.py                # 모델 B
     ├── train_C.py                # 모델 C
+    ├── train_D.py                # 모델 D
     └── temp.py                   # 보조 학습·검증 스크립트 (첫 32장 비교 및 비트 출력)
 ```
 

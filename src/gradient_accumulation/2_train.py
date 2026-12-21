@@ -19,7 +19,7 @@ diff_A_C = (W_A - W_C).abs().max()
 
 print("방법\t첫32장 A와의 차이\t총 갱신 횟수\t정답 수/512\t정확도")
 print(f"A\t0\t\t\t{A_step_count}\t\t{A_correct}/{A_total}\t\t{A_correct/A_total*100:.2f}%")
-print(f"A\t{diff_A_B:.5e}\t\t{B_step_count}\t\t{B_correct}/{B_total}\t\t{B_correct/B_total*100:.2f}%")
-print(f"A\t{diff_A_C:.5e}\t\t{C_step_count}\t\t{C_correct}/{C_total}\t\t{C_correct/C_total*100:.2f}%")
+print(f"B\t{diff_A_B:.5e}\t\t{B_step_count}\t\t{B_correct}/{B_total}\t\t{B_correct/B_total*100:.2f}%")
+print(f"C\t{diff_A_C:.5e}\t\t{C_step_count}\t\t{C_correct}/{C_total}\t\t{C_correct/C_total*100:.2f}%")
 
 
