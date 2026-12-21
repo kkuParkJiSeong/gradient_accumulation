@@ -63,4 +63,4 @@ if __name__ == "__main__":
     W_B = load_model("B_first_32_train").conv1.weight.detach()
     diff_A_B = (W_A - W_B).abs().max()
     print("방법\t첫32장 A와의 차이\t총 갱신 횟수\t정답 수/512\t정확도")
-    print(f"A\t{diff_A_B}\t\t\t{step_count}\t\t{correct}/{total}\t\t{correct/total*100:.2f}%")
+    print(f"A\t{diff_A_B:.5e}\t\t\t{step_count}\t\t{correct}/{total}\t\t{correct/total*100:.2f}%")
