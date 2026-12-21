@@ -3,7 +3,7 @@ import torch.nn as nn
 import torch.optim as optim
 
 from gradient_accumulation.data import load_data
-from gradient_accumulation.model import MultiClassImageClassifier, load_model, save_model, LR, MOMENTUM
+from gradient_accumulation.model import load_model, save_model, LR, MOMENTUM
 
 EPOCHS = 5
 BATCH_SIZE = 32

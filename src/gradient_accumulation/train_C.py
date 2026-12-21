@@ -3,7 +3,7 @@ import torch.nn as nn
 import torch.optim as optim
 
 from gradient_accumulation.data import load_data
-from gradient_accumulation.model import MultiClassImageClassifier, load_model, save_model, LR, MOMENTUM
+from gradient_accumulation.model import load_model, save_model, LR, MOMENTUM
 
 EPOCHS = 5
 BATCH_SIZE = 8
@@ -62,9 +62,9 @@ def train_eval_C():
 
 if __name__ == "__main__":
     step_count, correct, total, _ = train_eval_C()
-    print("모델 A 학습 결과")
+    print("모델 C 학습 결과")
     W_A = load_model("A_first_32_train").conv1.weight.detach()
     W_C = load_model("C_first_32_train").conv1.weight.detach()
     diff_A_C = (W_A - W_C).abs().max()
     print("방법\t첫32장 A와의 차이\t총 갱신 횟수\t정답 수/512\t정확도")
-    print(f"A\t{diff_A_C:.5e}\t\t\t{step_count}\t\t{correct}/{total}\t\t{correct/total*100:.2f}%")
+    print(f"C\t{diff_A_C:.5e}\t\t\t{step_count}\t\t{correct}/{total}\t\t{correct/total*100:.2f}%")
